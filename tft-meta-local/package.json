@@ -1,0 +1,14 @@
+{
+  "name": "tft-meta-local",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "scrape": "node scripts/scrape-meta.js",
+    "update": "node scripts/update-if-needed.js",
+    "init-state": "node scripts/init-state.js"
+  },
+  "dependencies": {
+    "playwright": "^1.54.0"
+  }
+}
